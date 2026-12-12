@@ -1,0 +1,6 @@
+@HitelesítésAPIÖnállóGyakorlás_HostAddress = http://localhost:5189
+
+GET {{HitelesítésAPIÖnállóGyakorlás_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
